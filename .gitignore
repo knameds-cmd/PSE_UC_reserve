@@ -1,0 +1,26 @@
+# Google Drive temp folders
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Build / cache
+build/
+dist/
+.cache/
